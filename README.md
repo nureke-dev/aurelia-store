@@ -13,6 +13,22 @@ A polished, production-style e-commerce storefront built with **Next.js 16**, **
 
 ---
 
+## 📸 Screenshots
+
+| Home | Catalog |
+| --- | --- |
+| ![Home page](docs/screenshots/01-home.png) | ![Product catalog](docs/screenshots/02-products.png) |
+
+| Product detail | Cart |
+| --- | --- |
+| ![Product detail](docs/screenshots/03-product.png) | ![Shopping cart](docs/screenshots/04-cart.png) |
+
+| Checkout |
+| --- |
+| ![Checkout](docs/screenshots/05-checkout.png) |
+
+---
+
 ## ✨ Features
 
 - **Curated catalog** — 12 products across 7 categories with ratings, badges (New / Bestseller / Limited) and rich imagery.
