@@ -1,36 +1,83 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Aurelia — Modern E-Commerce Storefront
 
-## Getting Started
+A polished, production-style e-commerce storefront built with **Next.js 16**, **React 19**, **TypeScript** and **Tailwind CSS v4**. Browse a curated catalog, add items to a persistent cart, and complete a simulated checkout — all with a clean, premium UI.
 
-First, run the development server:
+> 🛍️ Portfolio project. Product data is mocked and payments are simulated — no backend or real transactions.
+
+<p align="left">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-16-000000?logo=next.js&logoColor=white" />
+  <img alt="React" src="https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white" />
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-4-38BDF8?logo=tailwindcss&logoColor=white" />
+</p>
+
+---
+
+## ✨ Features
+
+- **Curated catalog** — 12 products across 7 categories with ratings, badges (New / Bestseller / Limited) and rich imagery.
+- **Live category filter & sort** — instant client-side filtering by category and sorting by price or rating.
+- **Persistent cart** — add, remove and change quantities; the cart survives reloads via `localStorage`.
+- **Slide-over cart drawer** — opens automatically when you add an item, with a live subtotal.
+- **Product detail pages** — statically generated (`generateStaticParams`) with quantity selector, color swatches and related products.
+- **Simulated checkout** — multi-section form with a sticky order summary and an order-confirmation screen.
+- **Fully responsive** — mobile-first layout that scales cleanly to desktop.
+- **Accessible & fast** — semantic markup, `aria-label`s, `next/image` optimization and prefetched routes.
+
+## 🧱 Tech Stack
+
+| Area | Choice |
+| --- | --- |
+| Framework | Next.js 16 (App Router, Turbopack) |
+| Language | TypeScript |
+| UI | React 19, Tailwind CSS v4 |
+| State | React Context + `localStorage` |
+| Fonts | Geist + Playfair Display (`next/font`) |
+| Images | `next/image` + Unsplash |
+
+## 🚀 Getting Started
 
 ```bash
+# install dependencies
+npm install
+
+# start the dev server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+# production build
+npm run build && npm start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📂 Project Structure
 
-## Learn More
+```
+aurelia-store/
+├── app/
+│   ├── page.tsx              # Home — hero, bestsellers, new arrivals
+│   ├── products/
+│   │   ├── page.tsx          # Catalog with filter & sort
+│   │   └── [id]/page.tsx     # Product detail (SSG)
+│   ├── cart/page.tsx         # Full cart page
+│   ├── checkout/page.tsx     # Simulated checkout
+│   └── layout.tsx            # Shell: Navbar, Footer, CartDrawer
+├── components/               # Navbar, Footer, ProductCard, CartDrawer, …
+└── lib/
+    ├── products.ts           # Mock catalog + types
+    ├── cart.tsx              # Cart context (persisted)
+    └── format.ts             # Currency formatting
+```
 
-To learn more about Next.js, take a look at the following resources:
+## 🗺️ Roadmap
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- [ ] Deploy a live demo to Vercel
+- [ ] Product search
+- [ ] Wishlist / favorites
+- [ ] Real backend + Stripe checkout
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📄 License
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT — free to use as a reference or starting point.
