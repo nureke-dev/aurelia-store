@@ -4,7 +4,10 @@ A polished, production-style e-commerce storefront built with **Next.js 16**, **
 
 > 🛍️ Portfolio project. Product data is mocked and payments are simulated — no backend or real transactions.
 
+### 🔗 [**View Live Demo →**](https://aurelia-store-red.vercel.app)
+
 <p align="left">
+  <a href="https://aurelia-store-red.vercel.app"><img alt="Live Demo" src="https://img.shields.io/badge/Live_Demo-Online-22c55e?logo=vercel&logoColor=white" /></a>
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-16-000000?logo=next.js&logoColor=white" />
   <img alt="React" src="https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white" />
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white" />
@@ -89,7 +92,7 @@ aurelia-store/
 
 ## 🗺️ Roadmap
 
-- [ ] Deploy a live demo to Vercel
+- [x] Deploy a live demo to Vercel
 - [ ] Product search
 - [ ] Wishlist / favorites
 - [ ] Real backend + Stripe checkout
